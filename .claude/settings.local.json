@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-WmiObject *)",
+      "PowerShell(uv python *)",
+      "PowerShell(uv run *)",
+      "Bash(uv add *)",
+      "Bash(uv run *)"
+    ]
+  }
+}
